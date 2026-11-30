@@ -22,7 +22,6 @@ section {
 .Heading-Op{
 border: solid;
 border-color: rgb(7, 21, 148);
-border-radius: 20px;
 background-color: rgb(114, 8, 8);
 color: rgb(255, 255, 255);
 }
@@ -30,7 +29,6 @@ color: rgb(255, 255, 255);
 .Op{
 border: solid;
 border-color: rgb(7, 21, 148);
-border-radius: 20px;
 background-color: rgb(16, 44, 138);
 color: rgb(255, 255, 255);
 }

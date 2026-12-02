@@ -26,7 +26,9 @@ border-style: dashed;
 background-color: rgb(248, 6, 6);
 border-width: 2px;
 border-radius: 20px;
+@media (max-width: 700px) {
 
+}
 }
 
 #PERSONA{
@@ -43,6 +45,9 @@ border-style: dotted;
 background-color: crimson;
 border-width: 2px;
 border-radius: 10px;
+@media (max-width: 700px) {
+
+}
 }
 
 .Minecraft-server-2{
@@ -51,6 +56,9 @@ border-style: ridge;
 background-color: firebrick;
 border-width: 2px;
 border-radius: 10px;
+@media (max-width: 700px) {
+
+}
 }
 
 .top {
@@ -61,22 +69,34 @@ border-radius: 10px;
 
     padding-bottom: 10px;
     border-bottom: 1px dashed black;
+    @media (max-width: 700px) {
+
+}
 }
 .intro {
     border: 1px dashed black;
     padding: 0 3px;
     height: 360px;
+    @media (max-width: 700px) {
+
+}
 }
 
 .intro h1 {
     margin: 5px 0 15px;
     font-size: 24px;
+    @media (max-width: 700px) {
+
+}
 }
 
 .intro p {
     margin: 0;
     font-size: 14px;
     line-height: 1.25;
+    @media (max-width: 700px) {
+
+}
 }
 
 .large-image {
@@ -97,6 +117,9 @@ border-radius: 10px;
     gap: 10px;
 
     padding-top: 10px;
+    @media (max-width: 700px) {
+
+}
 }
 
 .card {
@@ -106,6 +129,9 @@ border-radius: 10px;
     text-align: center;
 
     padding: 10px;
+    @media (max-width: 700px) {
+
+}
 }
 
 
@@ -126,7 +152,9 @@ border-radius: 10px;
 .card h2 {
     margin: 5px 0 20px;
     font-size: 24px;
+@media (max-width: 700px) {
 
+}
 }
 
 
@@ -136,21 +164,33 @@ border-radius: 10px;
     margin: 0;
     font-size: 12px;
     line-height: 1.25;
+    @media (max-width: 700px) {
+
+}
 }
 
 #GB {
     max-width: 50px;
     height: 50px;
+    @media (max-width: 700px) {
+
+}
 }
 
 #DS {
     max-width: 50px;
     height: 50px;
+    @media (max-width: 700px) {
+
+}
 }
 
 #OB {
     max-width: 50px;
     height: 50px;
+    @media (max-width: 700px) {
+
+}
 }
 
 body {

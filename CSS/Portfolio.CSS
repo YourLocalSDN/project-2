@@ -208,6 +208,49 @@ body {
 #welcomeMessage {
     text-align: center;
     font-size: 40px;
-    color: white;
+    color: rgb(0, 0, 0);
     font-family: Arial, sans-serif;
+}
+
+#themetoggle {
+    background-color: rgb(95, 14, 14);
+    color: rgb(255, 255, 255);
+    font-family: fantasy;
+    font-size: large;
+    padding: 2px;
+    margin: 5px;
+    size: 20px;
+    
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+    transition: 0.3s;
+}
+
+:root {
+    --background: white;
+    --text: black;
+    --card: #eeeeee;
+}
+
+.dark-mode {
+    --background: #121212;
+    --text: white;
+    --card: #242424;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.card {
+    background-color: var(--card);
+}
+
+.Heading {
+    background-color: var(--card);
 }

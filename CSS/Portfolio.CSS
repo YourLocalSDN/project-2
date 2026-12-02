@@ -204,3 +204,10 @@ body {
   background-color: black;
   color: white;
 }
+
+#welcomeMessage {
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    font-family: Arial, sans-serif;
+}

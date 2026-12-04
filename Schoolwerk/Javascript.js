@@ -24,9 +24,9 @@ let currentTheme = localStorage.getItem("theme");
 
 if (currentTheme === "dark") {
     document.body.classList.add("dark-mode");
-    themeToggle.textContent = "☀️ Light Mode";
+    themeToggle.textContent = "Light Mode";
 } else {
-    themeToggle.textContent = "🌙 Dark Mode";
+    themeToggle.textContent = "Dark Mode";
 }
 
 themeToggle.addEventListener("click", function() {
@@ -34,10 +34,10 @@ themeToggle.addEventListener("click", function() {
     document.body.classList.toggle("dark-mode");
 
     if (document.body.classList.contains("dark-mode")) {
-        themeToggle.textContent = "☀️ Light Mode";
+        themeToggle.textContent = "Light Mode";
         localStorage.setItem("theme", "dark");
     } else {
-        themeToggle.textContent = "🌙 Dark Mode";
+        themeToggle.textContent = "Dark Mode";
         localStorage.setItem("theme", "light");
     }
 

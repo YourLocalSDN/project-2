@@ -1,19 +1,12 @@
-console.log("Hallo wereld!");
-const hour = new Date().getHours();
+let titel = document.querySelector("#titel");
 
-let message;
 
-if (hour >= 5 && hour < 12) {
-    message = "Good morning!";
-} 
-else if (hour >= 12 && hour < 18) {
-    message = "Good afternoon!";
-} 
-else if (hour >= 18 && hour < 22) {
-    message = "Good evening!";
-} 
-else {
-    message = "Good night!";
-}
+let knop = document.querySelector("#knop");
+let tekst = document.querySelector("#tekst");
 
-document.getElementById("welcomeMessage").textContent = message;
+knop.addEventListener("click", function() {
+    tekst.textContent = "Je hebt geklikt!";
+    tekst.style.color = "red";
+    knop.textContent = "Gelukt!";
+    titel.textContent = "Welkom bij DOM!";
+});

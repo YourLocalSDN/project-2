@@ -8,11 +8,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
-
 <p id="demo"></p>
 
     <div class="topnav">
-  <a href="#home" class="active">Logo</a>
+  <a class="active">Logo</a>
   <!-- Navigation links (hidden by default) -->
   <div id="myLinks">
     <a href="Portfolio.html">Portfolio</a>
@@ -22,6 +21,8 @@
     <a href="Mijn opleiding.html">Mijn opleiding</a>
     <a href="Mijn ervaring.html">Mijn ervaring</a>
   </div>
+          <button id="themeToggle">Dark Mode</button>
+        <h1 id="welcomeMessage"></h1>
   <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
   <a href="javascript:void(0);" class="icon" onclick="myFunction()">
     <i class="fa fa-bars"></i>
@@ -32,7 +33,7 @@
 
      <main>
         <h1 class="Heading">Heading</h1>
-        <p class="Heading">Ik ben Boaz, Ik ben 16 jaar.
+        <p class="Heading" class="Text-for-Phones">Ik ben Boaz, Ik ben 16 jaar.
         Ik ben geboren in Rotterdam, Maar ik woon in Barendrecht.
         Ik woon thuis met mijn 2 zusjes, mijn broertje, en mijn vader en moeder.
         Mijn hobby's zijn: Gamen, Anime kijken, Cosplayen, Shoppen en Pokemon- en Yu-gi-oh- -Kaarten verzamelen.</p>
@@ -49,7 +50,7 @@
 
                 <h2>Mijn projecten</h2>
 
-                <p>
+                <p class="Text-for-Phones">
                    Ik heb onder andere meegewerkt aan een aantal minecraft bedrock edition servers. Ook heb ik mijn eigen roblox games gemaakt.
                    Hierdoor heb ik een beetje ervaring met coderen, maar niet zoveel.
                 </p>
@@ -61,7 +62,7 @@
 
                 <h2>Crafty PVP</h2>
 
-                <p>
+                <p class="Text-for-Phones">
                  Ik was Admin op een engelse minecraft server genaamd Crafty PVP, het was super populair geworden, waardoor het af en toe wel moeilijk was om in de server te komen.
         Het was super leuk dat ik voor die server admin mocht zijn maar helaas was de server te duur geworden om open te houden dus moest hij afgesloten worden.   
                 </p>
@@ -73,7 +74,7 @@
 
                 <h2>Starburst SMP</h2>
 
-                <p>
+                <p class="Text-for-Phones">
                     Een andere minecraft server waar ik admin voor ben/was heet Starburst Smp. Het was een Server die gescripted was net zoals The Unstable SMP.
         Iedereen die erop speelt heeft zijn eigen lore en backstory. Soms hadden 2 mensen dezelfde backstory maar dat was dan omdat ze er zelf voor hadden gekozen.
                 </p>
@@ -112,7 +113,7 @@ if (confirm("Deze website gebruikt cookies, Klik op OK om verder te gaan")) {
 }</script>
 <script>
 // Set the date we're counting down to
-let countDownDate = new Date("Jan 5, 2030 15:37:25").getTime();
+let countDownDate = new Date("Dec 11, 2026 12:45:00").getTime();
 
 // Update the count down every 1 second
 let x = setInterval(function() {
@@ -136,7 +137,7 @@ let x = setInterval(function() {
   // If the count down is finished, write some text
   if (distance < 0) {
     clearInterval(x);
-    document.getElementById("demo").innerHTML = "EXPIRED";
+    document.getElementById("demo").innerHTML = "Einde Sprint 4";
   }
 }, 1000);
 </script>
